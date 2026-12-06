@@ -1,6 +1,6 @@
 <?php
 require 'classes/db1.php';
-$id=$_GET['id'];
+$id=(int)$_GET['id'];
 $result = mysqli_query($conn,"SELECT * FROM events,event_info ef,student_coordinator s,staff_coordinator st WHERE type_id = $id and ef.event_id=events.event_id and s.event_id=events.event_id and st.event_id=events.event_id  ");
 ?>
 

@@ -1,5 +1,5 @@
 <?php require 'classes/db1.php';
-$id=$_GET['id'];
+$id=(int)$_GET['id'];
 
 $sql="delete from events where event_id='$id';";
 $sql.="delete from event_info where event_id='$id';";
